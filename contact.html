@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — ASDELIS</title>
+<meta name="description" content="ASDELIS, l'association des anciens élèves de Shaumba et Lisanga.">
+<meta name="theme-color" content="#0b1633">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ASDELIS">
+<meta property="og:title" content="Contact — ASDELIS">
+<meta property="og:description" content="ASDELIS, l'association des anciens élèves de Shaumba et Lisanga.">
+<meta property="og:image" content="https://asdelis.netlify.app/images/partage.jpg">
+<link rel="icon" href="/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<section class="page-hero">
+  <canvas class="stars"></canvas>
+  <div class="wrap">
+    <div class="crumb"><a href="/index.html">Accueil</a> / Contact</div>
+    <div class="kicker" style="margin-top:1rem">Contact</div>
+    <h1>Rejoindre et contacter ASDELIS</h1>
+    <p>Inscrivez-vous sur la plateforme ou écrivez-nous.</p>
+  </div>
+</section>
+<section class="join">
+  <div class="wrap">
+    <div class="kicker">Nous avons besoin de vous</div>
+    <h2 class="title">Rejoignez la communauté ASDELIS</h2>
+    <p data-t="rejoindre.texte"></p>
+    <div class="steps">
+      <div class="step"><b>01</b><p>Inscrivez-vous dès aujourd'hui sur la plateforme ASDELIS.</p></div>
+      <div class="step"><b>02</b><p>Complétez votre profil avec votre parcours, vos compétences et votre expertise.</p></div>
+      <div class="step"><b>03</b><p>Faites passer le message à vos anciens camarades.</p></div>
+    </div>
+    <a class="btn btn-gold joinBtn" target="_blank" rel="noopener">S'inscrire maintenant →</a><br>
+    <span class="link-pill joinTxt"></span>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="kicker reveal">Écrivez-nous</div>
+    <h2 class="title reveal">Restons en contact</h2>
+    <div class="contact-split">
+      <form class="form reveal" name="contact" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Ne pas remplir : <input name="bot-field"></label></p>
+        <div class="row">
+          <label>Nom complet *<input name="nom" required></label>
+          <label>E-mail *<input type="email" name="email" required></label>
+        </div>
+        <div class="row">
+          <label>Téléphone<input type="tel" name="telephone" placeholder="+243…"></label>
+          <label>Vous êtes
+            <select name="profil"><option>Ancien de Shaumba</option><option>Ancien de Lisanga</option><option>Partenaire / entreprise</option><option>Autre</option></select>
+          </label>
+        </div>
+        <label>Promotion (année de sortie)<input name="promotion" placeholder="Ex. : 2010"></label>
+        <label>Objet *<input name="objet" required></label>
+        <label>Message *<textarea name="message" rows="6" required></textarea></label>
+        <button class="btn btn-gold" type="submit">Envoyer le message →</button>
+      </form>
+      <div class="contact-grid">
+        <div class="contact reveal"><div class="ic">✉️</div><h3>E-mail</h3><a id="mail"></a></div>
+        <div class="contact reveal"><div class="ic">💬</div><h3>WhatsApp</h3><a id="wa" target="_blank" rel="noopener"></a></div>
+        <div class="contact reveal"><div class="ic">📍</div><h3>Siège</h3><span data-t="contact.adresse"></span></div>
+        <div class="contact reveal"><h3>Suivez-nous</h3><div class="social dark" id="pageSocial" style="justify-content:center"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="/js/site.js"></script>
+</body>
+</html>
