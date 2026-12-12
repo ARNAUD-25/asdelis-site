@@ -2,12 +2,12 @@
   "ecoles": [
     {
       "nom": "Shaumba",
-      "texte": "[Courte présentation de l'école : lieu, année de fondation, valeurs.]",
+      "texte": "Le Lycée Monseigneur Shaumba (souvent appelé Institut Mgr Shaumba) est un établissement d'enseignement secondaire pour jeunes filles situé dans la commune de la Gombe à Kinshasa. Fondé en 1961, c'est l'une des grandes écoles pilotes conventionnées protestantes de l'Église du Christ au Congo (ECC), reconnue pour ses résultats à l'Examen d'État.",
       "image": "/images/uploads/images.jpg"
     },
     {
       "nom": "Lisanga",
-      "texte": "[Courte présentation de l'école : lieu, année de fondation, valeurs.]",
+      "texte": "L’Institut Monseigneur Bokeleale est un établissement d’enseignement situé à Kinshasa, en République Démocratique du Congo. Connu pour son sérieux académique et son engagement dans la formation des jeunes, il joue un rôle essentiel dans le paysage éducatif de la capitale congolaise.",
       "image": "/images/uploads/1_jvdwkq1wkt4gjf6b65_gwq.png"
     }
   ]
