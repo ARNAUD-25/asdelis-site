@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASDELIS — Anciens de Shaumba & Lisanga</title>
+<meta name="description" content="ASDELIS, l'association des anciens élèves de Shaumba et Lisanga.">
+<meta name="theme-color" content="#0b1633">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ASDELIS">
+<meta property="og:title" content="ASDELIS — Anciens de Shaumba & Lisanga">
+<meta property="og:description" content="ASDELIS, l'association des anciens élèves de Shaumba et Lisanga.">
+<meta property="og:image" content="https://asdelis.netlify.app/images/partage.jpg">
+<link rel="icon" href="/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<!-- Netlify Identity : nécessaire pour accepter les invitations des éditeurs -->
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>if(window.netlifyIdentity){netlifyIdentity.on('init',u=>{if(!u)netlifyIdentity.on('login',()=>location.href='/admin/')})}</script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <canvas class="stars"></canvas>
+  <div class="hero-in wrap">
+    <img class="hero-logo" src="/images/logo.png" alt="Logo ASDELIS">
+    <div class="kicker" data-t="accueil.surtitre"></div>
+    <h1><span data-t="accueil.titre" style="color:#fff"></span><br><span data-t="accueil.titre_or"></span></h1>
+    <p data-t="accueil.texte"></p>
+    <div class="btns">
+      <a class="btn btn-gold" href="/contact.html">Rejoindre ASDELIS →</a>
+      <a class="btn btn-line" href="/qui-sommes-nous.html">Découvrir l'association</a>
+    </div>
+  </div>
+  <div class="scroll">DÉFILER ↓</div>
+</section>
+<section class="stats"><div class="wrap" id="chiffres"></div></section>
+
+<section>
+  <div class="wrap split">
+    <div class="photo-frame reveal"><img data-img="histoire.image" alt="Histoire d'ASDELIS"></div>
+    <div class="reveal">
+      <div class="kicker">Qui sommes-nous</div>
+      <h2 class="title" data-t="histoire.titre"></h2>
+      <div class="lead" id="histIntro"></div>
+      <a class="btn btn-navy" href="/qui-sommes-nous.html" style="margin-top:1rem">En savoir plus →</a>
+    </div>
+  </div>
+</section>
+
+<section class="schools">
+  <div class="wrap">
+    <div class="kicker reveal">Nos racines</div>
+    <h2 class="title reveal">Deux écoles, une seule communauté</h2>
+    <div class="school-grid" id="ecolesGrid"></div>
+  </div>
+</section>
+
+<section class="missions">
+  <div class="wrap">
+    <div class="kicker reveal">Notre ambition</div>
+    <h2 class="title reveal" data-t="missions.titre"></h2>
+    <p class="lead reveal" data-t="missions.texte"></p>
+    <div class="cards" id="cartes"></div>
+  </div>
+</section>
+
+<section class="news">
+  <div class="wrap">
+    <div class="kicker reveal">Actualités</div>
+    <h2 class="title reveal">La vie de l'association</h2>
+    <div class="news-grid" id="newsLast"></div>
+    <div class="more"><a class="btn btn-navy" href="/actualites.html">Toutes les actualités →</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker reveal">Galerie</div>
+    <h2 class="title reveal">Nos plus beaux moments</h2>
+    <div class="gallery" id="gallery" data-limit="6"></div>
+    <div class="more"><a class="btn btn-navy" href="/galerie.html">Voir toute la galerie →</a></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker reveal">Agenda</div>
+    <h2 class="title reveal">Prochains événements</h2>
+    <div class="agenda" id="agendaProchains"></div>
+    <div class="more"><a class="btn btn-navy" href="/agenda.html">Tout l'agenda →</a></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="newsletter reveal">
+      <div><div class="kicker">Newsletter</div><h2>Restez informé</h2><p>Recevez les actualités et les prochains événements d'ASDELIS directement par e-mail.</p></div>
+      <form name="newsletter" method="POST" action="/merci-newsletter.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="newsletter">
+        <p class="hidden"><label>Ne pas remplir : <input name="bot-field"></label></p>
+        <input type="email" name="email" placeholder="Votre adresse e-mail" required aria-label="Adresse e-mail">
+        <button class="btn btn-gold" type="submit">S'abonner</button>
+        <small>Vous pourrez vous désabonner à tout moment en nous écrivant.</small>
+      </form>
+    </div>
+  </div>
+</section>
+<div class="lightbox" id="lb" onclick="this.classList.remove('on')"><button aria-label="Fermer">×</button><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure></div>
+<section class="join">
+  <div class="wrap">
+    <div class="kicker">Nous avons besoin de vous</div>
+    <h2 class="title">Rejoignez la communauté ASDELIS</h2>
+    <p data-t="rejoindre.texte"></p>
+    <div class="steps">
+      <div class="step"><b>01</b><p>Inscrivez-vous dès aujourd'hui sur la plateforme ASDELIS.</p></div>
+      <div class="step"><b>02</b><p>Complétez votre profil avec votre parcours, vos compétences et votre expertise.</p></div>
+      <div class="step"><b>03</b><p>Faites passer le message à vos anciens camarades.</p></div>
+    </div>
+    <a class="btn btn-gold joinBtn" target="_blank" rel="noopener">S'inscrire maintenant →</a><br>
+    <span class="link-pill joinTxt"></span>
+  </div>
+</section>
+<script src="/js/site.js"></script>
+</body>
+</html>
