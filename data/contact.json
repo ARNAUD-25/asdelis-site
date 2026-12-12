@@ -1,0 +1,20 @@
+{
+  "rejoindre": {
+    "texte": "Inscrivez-vous sur notre plateforme, complétez votre profil et participez à la vie de l'association.",
+    "lien": "https://mylibota.com/join/organisation/asdelis",
+    "lien_espace": "https://mylibota.com"
+  },
+  "contact": {
+    "email": "contact@asdelis.org",
+    "whatsapp": "+243 XXX XXX XXX",
+    "adresse": "Kinshasa, RD Congo"
+  },
+  "reseaux": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "youtube": "",
+    "tiktok": "",
+    "groupe_whatsapp": ""
+  }
+}

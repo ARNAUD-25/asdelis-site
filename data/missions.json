@@ -1,0 +1,23 @@
+{
+  "missions": {
+    "titre": "Transformer notre réseau en une véritable force collective",
+    "texte": "Le plan stratégique 2026-2030 repose sur des actions concrètes au service des membres et de nos écoles.",
+    "cartes": [
+      {
+        "icone": "🤝",
+        "titre": "Rassembler",
+        "texte": "Identifier et connecter les anciens, où qu'ils soient dans le monde."
+      },
+      {
+        "icone": "💼",
+        "titre": "Créer des opportunités",
+        "texte": "Partager les offres d'emploi, de stage et les projets entrepreneuriaux."
+      },
+      {
+        "icone": "🏫",
+        "titre": "Soutenir nos écoles",
+        "texte": "Mettre notre expérience et nos moyens au service des élèves d'aujourd'hui."
+      }
+    ]
+  }
+}

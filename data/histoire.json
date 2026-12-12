@@ -1,0 +1,25 @@
+{
+  "histoire": {
+    "titre": "Une famille née sur les bancs de Shaumba et de Lisanga",
+    "texte": "ASDELIS rassemble les anciens élèves de Shaumba et de Lisanga. Aujourd'hui, nous sommes présents partout dans le monde, dans de grandes institutions, des entreprises et pratiquement tous les secteurs d'activité.\n\n[Complétez ici : date de création, histoire de l'association, faits marquants.]",
+    "image": "/images/histoire.jpg",
+    "valeurs": [
+      {
+        "titre": "Solidarité",
+        "texte": "S'entraider entre anciens"
+      },
+      {
+        "titre": "Excellence",
+        "texte": "Faire rayonner nos talents"
+      },
+      {
+        "titre": "Engagement",
+        "texte": "Servir nos écoles"
+      },
+      {
+        "titre": "Transmission",
+        "texte": "Guider les plus jeunes"
+      }
+    ]
+  }
+}

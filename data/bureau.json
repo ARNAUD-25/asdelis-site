@@ -1,0 +1,34 @@
+{
+  "bureau": [
+    {
+      "nom": "Nom Prénom",
+      "role": "Coordonnateur",
+      "photo": "/images/bureau-1.jpg"
+    },
+    {
+      "nom": "Nom Prénom",
+      "role": "Coordonnateur adjoint",
+      "photo": "/images/bureau-2.jpg"
+    },
+    {
+      "nom": "Nom Prénom",
+      "role": "Secrétaire",
+      "photo": "/images/bureau-3.jpg"
+    },
+    {
+      "nom": "Nom Prénom",
+      "role": "Trésorier",
+      "photo": "/images/bureau-4.jpg"
+    },
+    {
+      "nom": "Nom Prénom",
+      "role": "Communication",
+      "photo": "/images/bureau-5.jpg"
+    },
+    {
+      "nom": "Nom Prénom",
+      "role": "Relations avec les écoles",
+      "photo": "/images/bureau-6.jpg"
+    }
+  ]
+}

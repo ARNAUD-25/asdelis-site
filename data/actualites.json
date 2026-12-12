@@ -1,0 +1,25 @@
+{
+  "actualites": [
+    {
+      "date": "Date",
+      "titre": "Installation de la nouvelle coordination",
+      "texte": "Présentation du plan stratégique ASDELIS 2026-2030.",
+      "image": "/images/actualite-1.jpg",
+      "corps": "[Texte complet de l'article. Laissez une ligne vide entre deux paragraphes.]\n\nDeuxième paragraphe de l'article."
+    },
+    {
+      "date": "Date",
+      "titre": "Titre de l'actualité",
+      "texte": "Courte description de l'événement.",
+      "image": "/images/actualite-2.jpg",
+      "corps": "[Texte complet de l'article. Laissez une ligne vide entre deux paragraphes.]\n\nDeuxième paragraphe de l'article."
+    },
+    {
+      "date": "Date",
+      "titre": "Titre de l'actualité",
+      "texte": "Courte description de l'événement.",
+      "image": "/images/actualite-3.jpg",
+      "corps": "[Texte complet de l'article. Laissez une ligne vide entre deux paragraphes.]\n\nDeuxième paragraphe de l'article."
+    }
+  ]
+}

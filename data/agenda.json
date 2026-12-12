@@ -1,0 +1,25 @@
+{
+  "evenements": [
+    {
+      "date": "2026-12-20",
+      "heure": "10:00",
+      "titre": "Assemblée générale ASDELIS",
+      "lieu": "Kinshasa (lieu à préciser)",
+      "description": "Présentation du plan stratégique 2026-2030 et échanges avec les membres."
+    },
+    {
+      "date": "2027-01-17",
+      "heure": "15:00",
+      "titre": "Rencontre des anciens — Nouvel An",
+      "lieu": "Kinshasa",
+      "description": "Moment convivial pour célébrer la nouvelle année entre anciens."
+    },
+    {
+      "date": "2027-02-14",
+      "heure": "09:00",
+      "titre": "Journée de soutien aux écoles",
+      "lieu": "Shaumba et Lisanga",
+      "description": "Visite des écoles et remise de matériel scolaire."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "galerie": [
+    {
+      "image": "/images/galerie/01.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/02.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/03.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/04.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/05.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/06.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/07.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/08.jpg",
+      "legende": ""
+    },
+    {
+      "image": "/images/galerie/09.jpg",
+      "legende": ""
+    }
+  ]
+}

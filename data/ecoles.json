@@ -1,0 +1,14 @@
+{
+  "ecoles": [
+    {
+      "nom": "Shaumba",
+      "texte": "[Courte présentation de l'école : lieu, année de fondation, valeurs.]",
+      "image": "/images/shaumba.jpg"
+    },
+    {
+      "nom": "Lisanga",
+      "texte": "[Courte présentation de l'école : lieu, année de fondation, valeurs.]",
+      "image": "/images/lisanga.jpg"
+    }
+  ]
+}

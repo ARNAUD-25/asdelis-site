@@ -1,0 +1,27 @@
+{
+  "accueil": {
+    "surtitre": "Anciens de Shaumba & Lisanga",
+    "titre": "La puissance de",
+    "titre_or": "la communauté",
+    "texte": "Derrière chaque ancien élève se trouvent une histoire et un talent. Ensemble, mettons-les au service de notre avenir et de nos écoles.",
+    "image": "/images/accueil.jpg"
+  },
+  "chiffres": [
+    {
+      "nombre": "2",
+      "libelle": "écoles d'origine"
+    },
+    {
+      "nombre": "XX",
+      "libelle": "promotions représentées"
+    },
+    {
+      "nombre": "XX",
+      "libelle": "pays de résidence"
+    },
+    {
+      "nombre": "2026",
+      "libelle": "nouvelle coordination"
+    }
+  ]
+}
