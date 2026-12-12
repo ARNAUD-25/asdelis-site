@@ -1,0 +1,175 @@
+# Configuration de l'interface d'édition (Decap CMS) du site ASDELIS
+backend:
+  name: git-gateway
+  branch: main
+
+locale: fr
+site_url: https://asdelis.netlify.app
+display_url: https://asdelis.netlify.app
+logo_url: /images/logo.png
+
+# Les photos envoyées depuis l'interface sont rangées ici
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: contenu
+    label: Contenu du site
+    editor: { preview: false }
+    files:
+
+      - name: accueil
+        label: "🏠 Accueil et chiffres clés"
+        file: data/accueil.json
+        fields:
+          - label: Accueil
+            name: accueil
+            widget: object
+            fields:
+              - { label: "Surtitre", name: surtitre, widget: string }
+              - { label: "Titre (blanc)", name: titre, widget: string }
+              - { label: "Titre (doré)", name: titre_or, widget: string }
+              - { label: "Texte d'introduction", name: texte, widget: text }
+              - { label: "Grande photo d'accueil", name: image, widget: image }
+          - label: Chiffres clés
+            name: chiffres
+            widget: list
+            summary: "{{fields.nombre}} {{fields.libelle}}"
+            fields:
+              - { label: "Nombre", name: nombre, widget: string }
+              - { label: "Libellé", name: libelle, widget: string }
+
+      - name: histoire
+        label: "📖 Qui sommes-nous"
+        file: data/histoire.json
+        fields:
+          - label: Qui sommes-nous
+            name: histoire
+            widget: object
+            fields:
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Texte (laisser une ligne vide entre deux paragraphes)", name: texte, widget: text }
+              - { label: "Photo", name: image, widget: image }
+              - label: Valeurs
+                name: valeurs
+                widget: list
+                summary: "{{fields.titre}}"
+                fields:
+                  - { label: "Valeur", name: titre, widget: string }
+                  - { label: "Description courte", name: texte, widget: string }
+
+      - name: ecoles
+        label: "🏫 Nos écoles"
+        file: data/ecoles.json
+        fields:
+          - label: Écoles
+            name: ecoles
+            widget: list
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: "Nom de l'école", name: nom, widget: string }
+              - { label: "Présentation", name: texte, widget: text }
+              - { label: "Photo", name: image, widget: image }
+
+      - name: missions
+        label: "🎯 Notre ambition"
+        file: data/missions.json
+        fields:
+          - label: Ambition
+            name: missions
+            widget: object
+            fields:
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Texte", name: texte, widget: text }
+              - label: Cartes
+                name: cartes
+                widget: list
+                summary: "{{fields.icone}} {{fields.titre}}"
+                fields:
+                  - { label: "Icône (emoji)", name: icone, widget: string }
+                  - { label: "Titre", name: titre, widget: string }
+                  - { label: "Texte", name: texte, widget: text }
+
+      - name: bureau
+        label: "👥 Coordination (bureau)"
+        file: data/bureau.json
+        fields:
+          - label: Membres du bureau
+            name: bureau
+            widget: list
+            summary: "{{fields.role}} — {{fields.nom}}"
+            fields:
+              - { label: "Nom complet", name: nom, widget: string }
+              - { label: "Fonction", name: role, widget: string }
+              - { label: "Photo (de préférence carrée)", name: photo, widget: image }
+
+      - name: actualites
+        label: "📰 Actualités"
+        file: data/actualites.json
+        fields:
+          - label: Actualités (la première de la liste s'affiche en premier)
+            name: actualites
+            widget: list
+            summary: "{{fields.date}} — {{fields.titre}}"
+            fields:
+              - { label: "Date", name: date, widget: string, hint: "Exemple : 15 décembre 2026" }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Résumé (affiché sur la liste)", name: texte, widget: text }
+              - { label: "Article complet (laisser une ligne vide entre deux paragraphes)", name: corps, widget: text }
+              - { label: "Photo", name: image, widget: image }
+
+      - name: galerie
+        label: "🖼️ Galerie photos"
+        file: data/galerie.json
+        fields:
+          - label: Photos
+            name: galerie
+            widget: list
+            summary: "{{fields.legende}}"
+            fields:
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Légende (facultatif)", name: legende, widget: string, required: false }
+
+      - name: contact
+        label: "✉️ Inscription et contact"
+        file: data/contact.json
+        fields:
+          - label: Bloc « Rejoindre »
+            name: rejoindre
+            widget: object
+            fields:
+              - { label: "Texte", name: texte, widget: text }
+              - { label: "Lien d'inscription LIBOTA", name: lien, widget: string }
+              - { label: "Lien du bouton « Espace membres » (connexion LIBOTA)", name: lien_espace, widget: string }
+          - label: Coordonnées
+            name: contact
+            widget: object
+            fields:
+              - { label: "E-mail", name: email, widget: string }
+              - { label: "WhatsApp (avec indicatif +243)", name: whatsapp, widget: string }
+              - { label: "Adresse", name: adresse, widget: string }
+          - label: Réseaux sociaux (laisser vide pour masquer)
+            name: reseaux
+            widget: object
+            fields:
+              - { label: "Facebook (lien de la page)", name: facebook, widget: string, required: false }
+              - { label: "Instagram", name: instagram, widget: string, required: false }
+              - { label: "LinkedIn", name: linkedin, widget: string, required: false }
+              - { label: "YouTube", name: youtube, widget: string, required: false }
+              - { label: "TikTok", name: tiktok, widget: string, required: false }
+              - { label: "Lien d'invitation au groupe ou à la chaîne WhatsApp", name: groupe_whatsapp, widget: string, required: false }
+
+      - name: agenda
+        label: "📅 Agenda"
+        file: data/agenda.json
+        fields:
+          - label: Événements (l'ordre n'a pas d'importance, le site les trie par date)
+            name: evenements
+            widget: list
+            summary: "{{fields.date}} — {{fields.titre}}"
+            fields:
+              - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
+              - { label: "Heure (facultatif)", name: heure, widget: string, required: false, hint: "Format 24 h, exemple : 15:00" }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Lieu", name: lieu, widget: string }
+              - { label: "Description", name: description, widget: text }
