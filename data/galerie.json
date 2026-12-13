@@ -1,40 +1,43 @@
 {
   "galerie": [
     {
-      "image": "/images/galerie/01.jpg",
+      "image": "/images/uploads/857302205_1451364370458538_8819422024556806003_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/02.jpg",
+      "image": "/images/uploads/857567824_1451243900470585_4121568098159492743_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/03.jpg",
+      "image": "/images/uploads/855437166_1451243047137337_857600552260784370_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/04.jpg",
+      "image": "/images/uploads/858653226_1451241200470855_4086041071842160216_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/05.jpg",
+      "image": "/images/uploads/872526786_1459917022936606_2529733025436838254_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/06.jpg",
+      "image": "/images/uploads/888602204_1466737502254558_8131804428673481037_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/07.jpg",
+      "image": "/images/uploads/889867841_1466737628921212_7302522194498680480_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/08.jpg",
+      "image": "/images/uploads/856592821_1451348273793481_8039088274983328662_n.jpg",
       "legende": ""
     },
     {
-      "image": "/images/galerie/09.jpg",
+      "image": "/images/uploads/858938616_1451351950459780_8152963680946605122_n.jpg",
       "legende": ""
+    },
+    {
+      "image": "/images/uploads/858122833_1451368413791467_8317593932344559682_n.jpg"
     }
   ]
 }
