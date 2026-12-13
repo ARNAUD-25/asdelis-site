@@ -102,6 +102,15 @@ collections:
               - { label: "Nom complet", name: nom, widget: string }
               - { label: "Fonction", name: role, widget: string }
               - { label: "Photo (de préférence carrée)", name: photo, widget: image }
+          - label: Membres du Conseil d'administration
+            name: conseil
+            widget: list
+            required: false
+            summary: "{{fields.role}} — {{fields.nom}}"
+            fields:
+              - { label: "Nom complet", name: nom, widget: string }
+              - { label: "Fonction", name: role, widget: string }
+              - { label: "Photo (de préférence carrée)", name: photo, widget: image }
 
       - name: actualites
         label: "📰 Actualités"
