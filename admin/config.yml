@@ -4,8 +4,8 @@ backend:
   branch: main
 
 locale: fr
-site_url: https://asdelis.netlify.app
-display_url: https://asdelis.netlify.app
+site_url: https://www.asdelis.org
+display_url: https://www.asdelis.org
 logo_url: /images/logo.png
 
 # Les photos envoyées depuis l'interface sont rangées ici
@@ -107,16 +107,25 @@ collections:
         label: "📰 Actualités"
         file: data/actualites.json
         fields:
-          - label: Actualités (la première de la liste s'affiche en premier)
+          - label: Actualités (le site les classe tout seul par date, la plus récente en premier)
             name: actualites
             widget: list
             summary: "{{fields.date}} — {{fields.titre}}"
             fields:
-              - { label: "Date", name: date, widget: string, hint: "Exemple : 15 décembre 2026" }
+              - { label: "Date", name: date, widget: string, hint: "Écrivez la date ainsi : 15 décembre 2026. Le site s'en sert pour classer les actualités." }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Résumé (affiché sur la liste)", name: texte, widget: text }
               - { label: "Article complet (laisser une ligne vide entre deux paragraphes)", name: corps, widget: text }
-              - { label: "Photo", name: image, widget: image }
+              - { label: "Photo principale (en haut de l'article et sur la liste)", name: image, widget: image }
+              - label: "Photos de l'événement (affichées sous l'article)"
+                name: photos
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{fields.legende}}"
+                fields:
+                  - { label: "Photo", name: image, widget: image }
+                  - { label: "Légende (facultatif)", name: legende, widget: string, required: false }
 
       - name: galerie
         label: "🖼️ Galerie photos"
