@@ -16,7 +16,7 @@ const FICHIERS = ['accueil', 'histoire', 'ecoles', 'missions', 'bureau', 'actual
 const $ = id => document.getElementById(id);
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = (o, p) => p.split('.').reduce((a, k) => a && a[k], o);
-const paras = t => esc(t).split(/\n\s*\n/).map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+const paras = t => esc(t).split(/\n\s*\n/).map(p => `<p>${p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>')}</p>`).join('');
 const slug = t => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const current = '/' + ((location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index') + '.html';
 
@@ -132,6 +132,12 @@ Promise.all(FICHIERS.map(f => fetch(`/data/${f}.json?v=${Date.now()}`).then(r =>
       const t = d.histoire?.texte || '';
       fill('histTexte', paras(t));
       fill('histIntro', paras(t.split(/\n\s*\n/)[0]));
+      // Photos à côté du texte : la photo principale puis toutes les autres, dans l'ordre de la liste
+      const ph = [d.histoire?.image, ...arr(d.histoire?.photos).map(p => p && p.image)].filter(Boolean);
+      if ($('histPhotos') && ph.length) {
+        $('histPhotos').className = 'collage reveal n' + Math.min(ph.length, 7);
+        $('histPhotos').innerHTML = ph.map(u => `<img src="${esc(u)}" alt="Photo ASDELIS" loading="lazy">`).join('');
+      }
       fill('valeurs', arr(d.histoire?.valeurs).map(T.valeur).join(''));
     });
     section('ambition', () => fill('cartes', arr(d.missions?.cartes).map(T.carte).join('')));
