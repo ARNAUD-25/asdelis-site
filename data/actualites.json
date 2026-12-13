@@ -1,11 +1,11 @@
 {
   "actualites": [
     {
-      "date": "Date",
-      "titre": "Titre de l'actualité",
-      "texte": "Courte description de l'événement.",
-      "image": "/images/actualite-2.jpg",
-      "corps": "[Texte complet de l'article. Laissez une ligne vide entre deux paragraphes.]\n\nDeuxième paragraphe de l'article."
+      "date": "9 décembre 2026",
+      "titre": "ASDELIS : LA COORDINATION NATIONALE ET LE CONSEIL D’ADMINISTRATION REÇUS PAR LE PRÉSIDENT NATIONAL DE L’ÉGLISE DU CHRIST AU CONGO (ECC)",
+      "texte": "Dans le cadre du renforcement des relations institutionnelles et de la présentation de ses orientations une délégation conduite par le président du Conseil d’administration M.Glodav DIAWA et la coordination nationale de l’Association des Anciens de Lisanga et Shaumba (ASDELIS) ont été reçus, ce mardi 9 décembre 2026, en fin de matinée, par le Président national de l’Église du Christ au Congo (ECC), le Révérend André Gédéon BOKUNDOWA BO-LIKABE",
+      "image": "/images/uploads/935782305_1503876405207334_5942278231527644080_n.jpg",
+      "corps": "Cette rencontre a constitué une occasion pour la délégation de présenter ses civilités au Président national de l’ECC, de lui exposer les grandes orientations de son plan d’action 2026-2030 et de lui remettre officiellement une invitation à prendre part à la cérémonie de présentation du plan stratégique de la nouvelle équipe dirigeante de l’ASDELIS.\n\nÀ cette occasion, le Révérend André Gédéon Bokundowa Bo-Likabe a réservé un accueil favorable à la délégation et a annoncé sa disponibilité à prendre part à cette activité prévue ce dimanche 13 décembre 2026, au Lycée Dr Shaumba, dans la salle BOMO GASPARD, à partir de 15 heures.\n\nCette participation annoncée constitue un moment important pour l’ASDELIS, qui entend inscrire son nouveau mandat dans une dynamique de dialogue, de collaboration et de valorisation des liens historiques entre les anciens de Lisanga et de Shaumba, ainsi qu'avec les institutions de leur environnement éducatif et confessionnel."
     },
     {
       "date": "18 octobre 2026",
