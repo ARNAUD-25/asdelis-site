@@ -96,6 +96,16 @@ const fill = (id, html) => { const el = $(id); if (el) el.innerHTML = html; };
 const safeUrl = u => /^(https?:\/\/|mailto:|\/)/i.test(String(u || '').trim()) ? String(u).trim() : '';
 const arr = v => Array.isArray(v) ? v : [];
 const DATE_OK = /^\d{4}-\d{2}-\d{2}$/;
+const MOIS_FR = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+// Transforme « 18 octobre 2026 », « 2026-10-18 » ou « 18/10/2026 » en nombre (AAAAMMJJ) ; null si la date n'est pas lisible
+const dateNum = t => {
+  const x = String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  let m;
+  if ((m = x.match(/(\d{4})-(\d{2})-(\d{2})/))) return +m[1] * 10000 + +m[2] * 100 + +m[3];
+  if ((m = x.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/))) return +m[3] * 10000 + +m[2] * 100 + +m[1];
+  if ((m = x.match(/(\d{1,2})\s*(?:er)?\s+([a-z]+)\.?\s+(\d{4})/))) { const i = MOIS_FR.findIndex(n => n.startsWith(m[2].slice(0, 3)) && m[2].length >= 3 && n.startsWith(m[2].slice(0, Math.min(m[2].length, 4)))); if (i >= 0) return +m[3] * 10000 + (i + 1) * 100 + +m[1]; }
+  return null;
+};
 
 // Chaque section est remplie séparément : une erreur dans l'une n'empêche pas les autres de s'afficher
 const section = (nom, fn) => { try { fn(); } catch (e) { console.warn('Section « ' + nom + ' » non affichée :', e); } };
@@ -110,6 +120,9 @@ Promise.all(FICHIERS.map(f => fetch(`/data/${f}.json?v=${Date.now()}`).then(r =>
     // Adresse unique pour chaque actualité, même si deux titres sont identiques
     const vus = {};
     arr(d.actualites).forEach(a => { const b = slug(a.titre || 'article') || 'article'; vus[b] = (vus[b] || 0) + 1; a._slug = vus[b] > 1 ? b + '-' + vus[b] : b; });
+
+    // Actualités classées par date, la plus récente en premier (une date illisible place l'actualité en dernier)
+    d.actualites = arr(d.actualites).map((a, i) => ({ a, i, n: dateNum(a.date) })).sort((x, y) => (y.n ?? -1) - (x.n ?? -1) || x.i - y.i).map(o => o.a);
 
     section('textes', () => document.querySelectorAll('[data-t]').forEach(el => el.textContent = get(d, el.dataset.t) || ''));
     section('accueil', () => { if ($('heroBg') && d.accueil?.image) $('heroBg').style.backgroundImage = `url("${encodeURI(d.accueil.image)}")`; });
@@ -153,6 +166,11 @@ Promise.all(FICHIERS.map(f => fetch(`/data/${f}.json?v=${Date.now()}`).then(r =>
           <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(location.href)}">${icon(RS.facebook[1])} Facebook</a>
           <a target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(location.href)}">${icon(RS.linkedin[1])} LinkedIn</a></div>
           <a class="back" href="/actualites.html">← Toutes les actualités</a>`;
+        const ph = arr(a.photos).filter(p => p && p.image);
+        if (ph.length && $('artPhotos')) {
+          $('artPhotos').innerHTML = `<div class="kicker">Photos</div><h2 class="title">${ph.length} photo${ph.length > 1 ? 's' : ''} de l'événement</h2><div class="gallery">${ph.map(p => `<figure><img src="${esc(p.image)}" alt="${esc(p.legende)}" loading="lazy" data-cap="${esc(p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ''}</figure>`).join('')}</div>`;
+          $('artPhotos').querySelectorAll('img').forEach(im => im.onclick = () => { $('lbimg').src = im.src; $('lbcap').textContent = im.dataset.cap; $('lb').classList.add('on'); });
+        }
       } else {
         document.title = 'Article introuvable — ASDELIS';
         $('artTitre').textContent = 'Article introuvable';
