@@ -140,6 +140,7 @@ Promise.all(FICHIERS.map(f => fetch(`/data/${f}.json?v=${Date.now()}`).then(r =>
       fill('ecolesDetail', arr(d.ecoles).map(e => `<div class="school-detail"><div class="photo-frame reveal"><img src="${esc(e.image)}" alt="${esc(e.nom)}"></div><div class="reveal"><div class="kicker">École</div><h2 class="title">${esc(e.nom)}</h2><div class="lead">${paras(e.texte)}</div></div></div>`).join(''));
     });
     section('bureau', () => fill('team', arr(d.bureau).map(T.membre).join('')));
+    section('conseil', () => { fill('conseil', arr(d.conseil).map(T.membre).join('')); if (!arr(d.conseil).length && $('conseilSec')) $('conseilSec').style.display = 'none'; });
     section('actualités', () => {
       const vide = '<p class="lead">Aucune actualité pour le moment.</p>';
       fill('news', arr(d.actualites).map(T.actu).join('') || vide);
