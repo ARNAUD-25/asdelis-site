@@ -48,8 +48,15 @@ collections:
             widget: object
             fields:
               - { label: "Titre", name: titre, widget: string }
-              - { label: "Texte (laisser une ligne vide entre deux paragraphes)", name: texte, widget: text }
-              - { label: "Photo", name: image, widget: image }
+              - { label: "Texte (Entrée = nouvelle ligne ; une ligne vide = nouveau paragraphe ; **mot** = en gras)", name: texte, widget: text }
+              - { label: "Photo principale (la plus grande)", name: image, widget: image }
+              - label: "Autres photos (affichées à côté du texte, ajoutez-en au moins 2)"
+                name: photos
+                widget: list
+                required: false
+                summary: "Photo"
+                fields:
+                  - { label: "Photo", name: image, widget: image }
               - label: Valeurs
                 name: valeurs
                 widget: list
