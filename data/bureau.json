@@ -1,34 +1,44 @@
 {
   "bureau": [
     {
-      "nom": "Nom Prénom",
-      "role": "Coordonnateur",
-      "photo": "/images/bureau-1.jpg"
+      "nom": "Ribariba Kithimo Émerance ",
+      "role": "Coordonnatrice Nationale",
+      "photo": "/images/uploads/img-20261213-wa0037.jpg"
     },
     {
-      "nom": "Nom Prénom",
-      "role": "Coordonnateur adjoint",
-      "photo": "/images/bureau-2.jpg"
+      "nom": "Mobunda Kazaka Sébastien ",
+      "role": "Coordonnateur National Adjoint",
+      "photo": "/images/uploads/img-20261213-wa0050.jpg"
     },
     {
-      "nom": "Nom Prénom",
-      "role": "Secrétaire",
-      "photo": "/images/bureau-3.jpg"
+      "nom": "Mushibi Bamba Berm's",
+      "role": "Chargé de communication",
+      "photo": "/images/uploads/img-20261213-wa0045.jpg"
     },
     {
-      "nom": "Nom Prénom",
-      "role": "Trésorier",
-      "photo": "/images/bureau-4.jpg"
+      "nom": "Josephat Siboko Boningoli",
+      "role": "Trésorière",
+      "photo": "/images/uploads/img-20261213-wa0041.jpg"
     },
     {
-      "nom": "Nom Prénom",
-      "role": "Communication",
-      "photo": "/images/bureau-5.jpg"
+      "nom": "Eale Ntshimbo Patience",
+      "role": "Chargée adjointe des affaires sociales et culturelles",
+      "photo": "/images/uploads/img-20261213-wa0047.jpg"
     },
     {
-      "nom": "Nom Prénom",
-      "role": "Relations avec les écoles",
-      "photo": "/images/bureau-6.jpg"
+      "nom": "Baende Lotulo Christian",
+      "role": "Chargé de projets et développement  ",
+      "photo": "/images/uploads/img-20261213-wa0051.jpg"
+    },
+    {
+      "nom": "Sabrina Ngimbi Ngoma",
+      "role": "Trésorière adjointe",
+      "photo": "/images/uploads/img-20261213-wa0052.jpg"
+    },
+    {
+      "nom": "Life Nzuzi Kisonga",
+      "role": "Chargé adjoint de projets et développement  ",
+      "photo": "/images/uploads/img-20261213-wa0064.jpg"
     }
   ]
 }
